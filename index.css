@@ -6,6 +6,7 @@ body {
     position: relative;
     top: 64px;
     left: 62px;
+    font-family: karla;
     
 }
 
@@ -34,5 +35,6 @@ p {
   border: none;
   color: #55F991;
   padding: 10px;
-  margin-right: 10px
+  margin-right: 10px;
+  font-family: inter;
 }
