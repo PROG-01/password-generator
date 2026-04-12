@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  text-align: center;
+  background-color: #1F2937;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  width: 500px;
+  height: 400px;
+  background-color: #001d3d;
+  padding: 16px;
+}
+
+#password-btn {
+  margin-bottom: 40px;
+  color: white;
+  background-color: #10B981;
+  padding: 9px 17px 9px 15px;
+  opacity: 100%;
+  border-radius: 6px;
+  border: none;
+}
+
+.highlight {
+  color: #4ADF86;
+}
+
+p {
+  color: #D5D4D8;
+}
+
+.output input {
+  background-color: #273549;
+  border-radius: 6px;
+  border: none;
+  color: #55F991;
+  padding: 10px;
+  margin-right: 10px
+}
