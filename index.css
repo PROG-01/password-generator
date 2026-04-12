@@ -1,5 +1,4 @@
 body {
-<<<<<<< HEAD
   margin: 0;
   text-align: center;
   background-color: #1F2937;
@@ -30,32 +29,6 @@ body {
 
 .highlight {
   color: #4ADF86;
-=======
-    margin: 0;
-    text-align: center;
-    background-color: #1F2937;
-    color: white;
-    position: relative;
-    top: 64px;
-    left: 62px;
-    font-family: karla;
-    
-}
-
-#password-btn {
-    margin-bottom: 40px;
-    color: white;
-    background-color: #10B981;
-    padding: 9px 17px 9px 15px;
-    opacity: 100%;
-    border-radius: 6px;
-    border: none;
-}
-
-.highlight {
-  color: #4ADF86
-  
->>>>>>> ae654961483b534ac45a646bf4d737aba624febf
 }
 
 p {
@@ -68,11 +41,5 @@ p {
   border: none;
   color: #55F991;
   padding: 10px;
-<<<<<<< HEAD
   margin-right: 10px
 }
-=======
-  margin-right: 10px;
-  font-family: inter;
-}
->>>>>>> ae654961483b534ac45a646bf4d737aba624febf
