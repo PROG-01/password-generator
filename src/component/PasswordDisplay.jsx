@@ -1,7 +1,10 @@
-function PasswordDisplay() {
+function PasswordDisplay({password}) {
 
     return (
-        <input />
+        <input 
+          value = {password} 
+          readOnly
+        />
     )
 
 }

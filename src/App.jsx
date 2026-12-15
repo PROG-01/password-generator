@@ -10,14 +10,14 @@ function App() {
         <>
           <div>
             <PasswordDisplay 
-              
+              password = {passwordOne}
             />
             <PasswordDisplay 
-
+              password = {passwordTwo}
             />
           </div>
-          
-          <button>Genearate Password</button>
+
+          <button>Generate Password</button>
         </>
     )
   
