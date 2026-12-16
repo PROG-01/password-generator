@@ -1,10 +1,17 @@
 import './App.css'
 import { useState } from 'react'
 import PasswordDisplay from './component/PasswordDisplay.jsx'
+import generatePassword from './utils/generatePassword.js'
 
 function App() {
     const [passwordOne, setPasswordOne] = useState('')
     const [passwordTwo, setPasswordTwo] = useState('')
+
+    function handleGeneratePassword(){
+
+      setPasswordOne(generatePassword())
+      setPasswordTwo(generatePassword())
+    }
 
     return (
         <>
@@ -17,7 +24,7 @@ function App() {
             />
           </div>
 
-          <button>Generate Password</button>
+          <button onClick = {handleGeneratePassword}>Generate Password</button>
         </>
     )
   
