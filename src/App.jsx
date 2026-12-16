@@ -6,16 +6,24 @@ import generatePassword from './utils/generatePassword.js'
 function App() {
     const [passwordOne, setPasswordOne] = useState('')
     const [passwordTwo, setPasswordTwo] = useState('')
+    const [length, setLength] = useState(15)
 
     function handleGeneratePassword(){
 
-      setPasswordOne(generatePassword())
-      setPasswordTwo(generatePassword())
+      setPasswordOne(generatePassword(length))
+      setPasswordTwo(generatePassword(length))
     }
 
     return (
         <>
           <div>
+            <input 
+            type = 'number' 
+            value = {length}
+            onChange = 
+            {(event) => setLength(Number(event.target.value))}
+            />
+
             <PasswordDisplay 
               password = {passwordOne}
             />
@@ -27,7 +35,6 @@ function App() {
           <button onClick = {handleGeneratePassword}>Generate Password</button>
         </>
     )
-  
 }
 
 export default App
