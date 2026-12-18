@@ -1,7 +1,8 @@
-import { useState } from 'react'
+import { useState, useRef, useEffect } from 'react'
 
  function PasswordDisplay({password}) {
     const [copied, setCopied] = useState(false)
+    const timerRef = useRef(null)
 
     async function handleCopy() {
         if (!password){
@@ -13,13 +14,22 @@ import { useState } from 'react'
 
             setCopied(true)
 
-            setTimeout(() => setCopied(false), 2000)
+            clearTimeout(timerRef.current)
+
+            timerRef.current = setTimeout(() => setCopied(false), 2000)
+
         }
         catch(error) {
             console.error('failed to copy:', error)
         }
-         
+
     }
+
+    useEffect(() => {
+        return () => {
+            clearTimeout(timerRef.current)
+        }
+    }, [])
 
     return (
         <>
