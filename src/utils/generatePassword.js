@@ -3,9 +3,13 @@ const characters = ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O",
 
 function generatePassword(length = 15){
     let password = ''
+    const randomValues = new Uint32Array(1)
 
     for (let i = 0; i < length; i++){
-        const randomIndex = Math.floor(Math.random() * characters.length)
+
+        crypto.getRandomValues(randomValues)
+
+        const randomIndex = (randomValues[0] % characters.length)
 
         password += characters[randomIndex] 
     }
