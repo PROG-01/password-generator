@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from 'react'
+import './PasswordDisplay.css'
 
  function PasswordDisplay({password}) {
     const [copied, setCopied] = useState(false)
@@ -37,6 +38,7 @@ import { useState, useRef, useEffect } from 'react'
             value = {password} 
             readOnly
             onClick={handleCopy}
+            className='password'
           />
 
           {copied && <p>Copied</p>}

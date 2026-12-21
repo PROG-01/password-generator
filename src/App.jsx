@@ -16,17 +16,34 @@ function App() {
     }
 
     return (
-        <>
+        <div className='container'>
+          <h1>Password <span>Generator</span></h1>
+          <p>Generate secure, random password with configuarble length</p>
           <div>
-            <input 
-            type = 'number' 
-            value = {length}
-            onChange = 
-            {(event) => setLength(Number(event.target.value))}
-            />
+            <div className='length'>
+              <p>password length</p>
+              <div>
+                <input 
+                type = 'number' 
+                value = {length}
+                onChange = 
+                {(event) => setLength(Number(event.target.value))}
+                className='text-field'
+              />
+              <p>Enter a length between 8 and 32</p>
+              </div>
+            </div>
 
-            {!isValidLength && <p>Password length must be a whole number between 8 and 32.</p>}
+            {!isValidLength && <p className='error'>Password length must be a whole number between 8 and 32.</p>}
 
+            <button 
+              onClick={handleGeneratePassword} 
+              disabled={!isValidLength}
+              className='btn'>
+              Generate Password
+          </button>
+
+          <div className='output'>
             <PasswordDisplay 
               password = {passwordOne}
             />
@@ -34,13 +51,10 @@ function App() {
               password = {passwordTwo}
             />
           </div>
-
-          <button 
-          onClick={handleGeneratePassword} 
-          disabled={!isValidLength}>
-            Generate Password
-          </button>
-        </>
+            
+            <p className='footer'>click a password to copy it.</p>
+          </div>
+        </div>
     )
 }
 
