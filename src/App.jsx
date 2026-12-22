@@ -18,10 +18,10 @@ function App() {
     return (
         <div className='container'>
           <h1>Password <span>Generator</span></h1>
-          <p>Generate secure, random password with configuarble length</p>
+          <p>Generate secure, random passwords with configuarable length</p>
           <div>
             <div className='length'>
-              <p>password length</p>
+              <p>Password length</p>
               <div>
                 <input 
                 type = 'number' 
@@ -39,7 +39,8 @@ function App() {
             <button 
               onClick={handleGeneratePassword} 
               disabled={!isValidLength}
-              className='btn'>
+              className='btn'
+            >
               Generate Password
           </button>
 
@@ -52,7 +53,7 @@ function App() {
             />
           </div>
             
-            <p className='footer'>click a password to copy it.</p>
+            <p className='footer'>Click a password to copy it.</p>
           </div>
         </div>
     )

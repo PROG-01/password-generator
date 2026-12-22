@@ -57,8 +57,24 @@ p {
 .output {
     display: flex;
     flex-direction: column;
+    font-family: 'JetBrains Mono', monospace;
 }
 
 .error {
     color: #F87171;
+}
+
+h1 > span {
+    color: #34D399;
+}
+
+.btn:disabled {
+    background-color: #475569;
+    color: #94A3B8;
+    cursor: not-allowed;
+}
+
+.btn:not(:disabled):hover {
+    background-color: #059669;
+    cursor: pointer;
 }
